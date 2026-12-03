@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rasmiy Veb-sayt | PAKHTAKOR TEAM 09</title>
+    <link rel="manifest" href="./manifest.json">
+    <meta name="theme-color" content="#ffd900">
+    <link rel="icon" type="image/jpeg" href="./paxtakor.jpg">
+    <link rel="apple-touch-icon" href="./paxtakor.jpg">
+    <link href="https://googleapis.com" rel="stylesheet">
+    <link rel="stylesheet" href="./bvb.css">
+</head>
+<body>
+
+    <div class="bvb-topbar">
+        <div class="container topbar-inner">
+            <span data-i18n="top_motto">INSPIRED BY DORTMUND • PAKHTAKOR TEAM FUTBOL AKADEMIYASI</span>
+            <div class="topbar-links">
+                <a href="tel:+998503703870">📞 +998 (50) 370-38-70</a>
+                <a href="#stadium" data-i18n="top_loc">📍 SERGELI, XON TEPA</a>
+            </div>
+        </div>
+    </div>
+
+    <header class="bvb-navbar">
+        <div class="container navbar-inner">
+            <a href="#" class="bvb-logo">
+                <img src="./paxtakor.jpg" alt="Pakhtakor Team">
+                <div class="logo-titles">
+                    <span class="main-t">PAKHTAKOR <strong>TEAM</strong></span>
+                    <span class="sub-t">INSPIRED BY DORTMUND • 09</span>
+                </div>
+            </a>
+
+            <div class="nav-right-controls">
+                <nav class="main-nav" id="navMenu">
+                    <a href="#hero" onclick="closeMenu()" data-i18n="nav_home">Bosh sahifa</a>
+                    <a href="#players" onclick="closeMenu()" data-i18n="nav_players">Jamoa va Qabul</a>
+                    <a href="#teams" onclick="closeMenu()" data-i18n="nav_schedule">Jadval</a>
+                    <a href="#stadium" onclick="closeMenu()" data-i18n="nav_stadium">Stadion</a>
+                    <a href="https://t.me" target="_blank" class="nav-cta-pill" data-i18n="nav_tg">TELEGRAM QABUL ⚽</a>
+                </nav>
+
+                <div class="bvb-lang-box">
+                    <button type="button" class="bvb-lang-btn" id="langBtn" aria-label="Tilni tanlash">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4">
+                            <polygon points="7.86 2 16.14 2 22 7.86 22 16.14 16.14 22 7.86 22 2 16.14 2 7.86 7.86 2"></polygon>
+                            <line x1="2" y1="12" x2="22" y2="12"></line>
+                            <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+                        </svg>
+                        <span id="currentLangText">UZ</span>
+                    </button>
+                    <div class="bvb-lang-dropdown" id="langDropdown">
+                        <button type="button" onclick="setLanguage('uz')">🇺🇿 O‘zbekcha (UZ)</button>
+                        <button type="button" onclick="setLanguage('ru')">🇷🇺 Русский (RU)</button>
+                        <button type="button" onclick="setLanguage('en')">🇬🇧 English (EN)</button>
+                    </div>
+                </div>
+
+                <button type="button" class="mobile-menu-btn" id="menuToggle" aria-label="Menyu">☰</button>
+            </div>
+        </div>
+    </header>
+
+    <section id="hero" class="bvb-hero">
+        <div class="container">
+            <div class="hero-box">
+                <span class="hero-tag" data-i18n="hero_tag">QABUL 2026 • O‘G‘IL VA QIZ BOLALAR UCHUN</span>
+                <h1 data-i18n="hero_title">PAKHTAKOR TEAM — KELAJAK CHEMPIONLARI!</h1>
+                <p data-i18n="hero_desc">Bosh murabbiy Salahov Aydin rahbarligida 2012, 2014, 2016, 2018-yilgi guruhlar va qizlar futbol jamoasiga qabul ochiq. Birinchi sinov mashg‘uloti 100% bepul!</p>
+                <div class="hero-btns">
+                    <a href="#players" class="btn-bvb-primary" data-i18n="hero_btn1">O‘Z GURUHINGIZNI TANLANG →</a>
+                    <a href="https://t.me" target="_blank" class="btn-bvb-secondary" data-i18n="hero_btn2">TELEGRAM ORQALI YOZILISH</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="players" class="bvb-section">
+        <div class="container">
+            <div class="section-head-bvb">
+                <h2 data-i18n="sec_players_title">JAMOA VA QABUL GURUHLARI</h2>
+                <a href="https://t.me" target="_blank" class="head-link" data-i18n="sec_players_link">Barcha guruhlar Telegramda →</a>
+            </div>
+
+            <div class="players-grid">
+                <div class="player-card">
+                    <div class="player-photo-wrap">
+                        <span class="year-badge" data-i18n="p1_badge">2012-YIL</span>
+                        <img src="./Afzal.jpg" alt="Afzal 2012">
+                    </div>
+                    <div class="player-info">
+                        <span class="player-group-label" data-i18n="p1_label">U-14 GURUHI • 2012-YILLAR</span>
+                        <h3>AFZAL</h3>
+                        <p class="player-desc" data-i18n="p1_desc">2012-yilda tug‘ilgan o‘smirlar jamoasi. Taktika, jismoniy tayyorgarlik va shahar turnirlari guruhi.</p>
+                        <a href="https://t.me/14" target="_blank" class="join-group-btn" data-i18n="join_btn">SHU GURUHGA QO‘SHILISH →</a>
+                    </div>
+                </div>
+
+                <div class="player-card">
+                    <div class="player-photo-wrap">
+                        <span class="year-badge" data-i18n="p2_badge">2014-YIL</span>
+                        <img src="./ali.jpg" alt="Ali 2014">
+                    </div>
+                    <div class="player-info">
+                        <span class="player-group-label" data-i18n="p2_label">U-12 GURUHI • 2014-YILLAR</span>
+                        <h3>ALI</h3>
+                        <p class="player-desc" data-i18n="p2_desc">2014-yilda tug‘ilgan bolalar jamoasi. Dribling, to‘p nazorati va jamoaviy o‘yin texnikasi.</p>
+                        <a href="https://t.me/12" target="_blank" class="join-group-btn" data-i18n="join_btn">SHU GURUHGA QO‘SHILISH →</a>
+                    </div>
+                </div>
+
+                <div class="player-card">
+                    <div class="player-photo-wrap">
+                        <span class="year-badge" data-i18n="p3_badge">2016-YIL</span>
+                        <img src="./diyor.jpg" alt="Diyor 2016">
+                    </div>
+                    <div class="player-info">
+                        <span class="player-group-label" data-i18n="p3_label">U-10 GURUHI • 2016-YILLAR</span>
+                        <h3>DIYOR</h3>
+                        <p class="player-desc" data-i18n="p3_desc">2016-yilda tug‘ilgan yosh futbolchilar. Aniq pas, zarba texnikasi va chaqqonlik mashg‘ulotlari.</p>
+                        <a href="https://t.me/10" target="_blank" class="join-group-btn" data-i18n="join_btn">SHU GURUHGA QO‘SHILISH →</a>
+                    </div>
+                </div>
+
+                <div class="player-card">
+                    <div class="player-photo-wrap">
+                        <span class="year-badge" data-i18n="p4_badge">2018-YIL</span>
+                        <img src="./rustam.jpg" alt="Rustam 2018">
+                    </div>
+                    <div class="player-info">
+                        <span class="player-group-label" data-i18n="p4_label">U-8 GURUHI • 2018-YILLAR</span>
+                        <h3>RUSTAM</h3>
+                        <p class="player-desc" data-i18n="p4_desc">2018-yilda tug‘ilgan bolalar uchun boshlang‘ich tayyorlov: koordinatsiya va futbolga ilk qadam.</p>
+                        <a href="https://t.me/9" target="_blank" class="join-group-btn" data-i18n="join_btn">SHU GURUHGA QO‘SHILISH →</a>
+                    </div>
+                </div>
+
+                <div class="player-card girls-special">
+                    <div class="player-photo-wrap">
+                        <span class="year-badge" data-i18n="p5_badge">QIZLAR FUTBOLI</span>
+                        <img src="./latifa.jpg" alt="Latifa Qizlar guruhi">
+                    </div>
+                    <div class="player-info">
+                        <span class="player-group-label" data-i18n="p5_label">QIZLARGA HAM QABUL BOR • U-8 / U-14</span>
+                        <h3>LATIFA</h3>
+                        <p class="player-desc" data-i18n="p5_desc">Qiz bolalar uchun maxsus futbol guruhi! Barcha yoshdagi qizlar uchun qabul ochiq va birinchi dars bepul.</p>
+                        <a href="https://t.me/18" target="_blank" class="join-group-btn neon-btn" data-i18n="join_btn">SHU GURUHGA QO‘SHILISH →</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="teams" class="bvb-section dark-surface">
+        <div class="container">
+            <div class="section-head-bvb">
+                <h2 data-i18n="sec_sched_title">MASHG‘ULOT JADVALI VA BOSH MURABBIY</h2>
+            </div>
+
+            <div class="squad-tabs">
+                <button type="button" class="sq-tab active" onclick="showSquad('u8', this)" data-i18n="tab_u8">U-8 (2018-yillar)</button>
+                <button type="button" class="sq-tab" onclick="showSquad('u10', this)" data-i18n="tab_u10">U-10 (2016-yillar)</button>
+                <button type="button" class="sq-tab" onclick="showSquad('u12', this)" data-i18n="tab_u12">U-12 (2014-yillar)</button>
+                <button type="button" class="sq-tab" onclick="showSquad('u14', this)" data-i18n="tab_u14">U-14 (2012-yillar)</button>

@@ -1,0 +1,15 @@
+{
+  "name": "PAKHTAKOR TEAM 09",
+  "short_name": "Pakhtakor 09",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#000000",
+  "theme_color": "#ffd900",
+  "icons": [
+    {
+      "src": "/paxtakor.jpg",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
